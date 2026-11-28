@@ -5,4 +5,7 @@ import { defineConfig } from 'astro/config';
 export default defineConfig({
     site: 'https://crimsonprince.github.io',
     base: '/',
+    build: {
+        inlineStylesheets: 'always',
+    },
 });

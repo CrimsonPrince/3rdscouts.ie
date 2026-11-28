@@ -7,7 +7,7 @@
   --color-scout-red-soft: #fef2f2;
   --color-topbar: #1e73be;
   --color-purple: #7413dc;
-  --color-teal: #00a794;
+  --color-teal: #007668;
   --color-blue: #006ddf;
   --color-dark: #1f2937;
   --color-darker: #111827;
@@ -139,7 +139,7 @@ p {
   font-weight: 900;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--color-scout-red);
+  color: var(--color-scout-red-dark);
   margin-bottom: 0.5rem;
 }
 

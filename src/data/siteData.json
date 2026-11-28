@@ -25,15 +25,15 @@
   "announcements": [
     {
       "id": "oiche-na-hoige-beavers",
-      "badge": "Upcoming Event • Oíche na hÓige",
-      "title": "Beaver Scouts \"Come Try It Night\"",
-      "description": "Donnybrook Scouts invites children aged 5–8 to our Beaver Scouts \"Come Try It Night\" for Oíche na hÓige! Beavers is the youngest section of Scouting—a place where kids can make lifelong friends, learn new skills, build confidence, and create unforgettable memories through fun, structured activities.",
-      "date": "Friday, 13th November",
-      "time": "6:00 p.m.",
-      "location": "Donnybrook Scout Hall (Brookvale Road, Donnybrook, D04 PV32)",
-      "who": "Children aged 5–8",
-      "ctaLabel": "Sign Up Here",
-      "ctaUrl": "https://forms.gle/m9Fmq7aj6Vw53Ehs5",
+      "badge": "Upcoming Event • Centenary",
+      "title": "Centenary Launch & Plaque Unveiling.",
+      "description": " Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam a accumsan mauris. fringilla faucibus sem tempor fermentum. Etiam ac laoreet nisi. Phasellus in leo sed ante finibus vestibulum. ",
+      "date": "Friday, 9th Janurary",
+      "time": "7:00 p.m.",
+      "location": "Donnybrook Fire Station",
+      "who": "The Entire Community",
+      "ctaLabel": "Learn More",
+      "ctaUrl": "/about",
       "image": "/images/oiche-na-hoige.png"
     },
     {
@@ -56,7 +56,7 @@
       "time": "6:30pm – 7:30pm",
       "detailTime": "Every Wednesday from 6:30–7:45pm at our Scout Hall",
       "email": "orionbeavers@gmail.com",
-      "icon": "/images/beaver-icon.png"
+      "icon": "/images/beavers-icon.png"
     },
     {
       "id": "oisin-beavers",

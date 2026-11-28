@@ -75,3 +75,4 @@ The Youth Application, Adult Application, Scout Hall Booking, and Contact Enquir
    - `.env` as `PUBLIC_APPS_SCRIPT_URL=...` (see [`.env.example`](.env.example)), or
    - [`src/data/siteData.json`](src/data/siteData.json) under `forms.appsScriptUrl`.
 6. Rebuild the site (`npm run build`). Submissions will automatically create and populate the **`Youth`**, **`Adults`**, **`Hall Bookings`**, and **`Enquiries`** tabs.
+apply@don

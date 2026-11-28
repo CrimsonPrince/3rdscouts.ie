@@ -32,7 +32,7 @@
       "time": "7:00 p.m.",
       "location": "Donnybrook Fire Station",
       "who": "The Entire Community",
-      "ctaLabel": "Read Centenary Details",
+      "ctaLabel": "More Centenary Details",
       "ctaUrl": "/about",
       "image": "/images/oiche-na-hoige.webp"
     },
@@ -43,92 +43,6 @@
       "description": "Founded in 1927 as one of the first troops in the Dublin community, Donnybrook Scout Group is preparing an action-packed calendar of activities and events to celebrate a century of All the Red Ties.",
       "ctaLabel": "Read Our History",
       "ctaUrl": "/about"
-    }
-  ],
-  "units": [
-    {
-      "id": "orion-beavers",
-      "name": "Orion Beavers",
-      "sectionSlug": "beavers",
-      "sectionLabel": "Beavers",
-      "ages": "Ages 6–8",
-      "day": "Wednesday",
-      "time": "6:30pm – 7:30pm",
-      "detailTime": "Every Wednesday from 6:30–7:45pm at our Scout Hall",
-      "email": "orionbeavers@gmail.com",
-      "icon": "/images/beavers-icon.webp"
-    },
-    {
-      "id": "oisin-beavers",
-      "name": "Oisín Beavers",
-      "sectionSlug": "beavers",
-      "sectionLabel": "Beavers",
-      "ages": "Ages 6–8",
-      "day": "Thursday",
-      "time": "6:30pm – 7:30pm",
-      "detailTime": "Every Thursday from 6:30–7:45pm at our Scout Hall",
-      "email": "oisinbeavers@gmail.com",
-      "icon": "/images/beavers-icon.webp"
-    },
-    {
-      "id": "celt-cubs",
-      "name": "Celt Cub Pack",
-      "sectionSlug": "cubs",
-      "sectionLabel": "Cubs",
-      "ages": "Ages 9–11",
-      "day": "Monday",
-      "time": "7:00pm – 8:30pm",
-      "detailTime": "Mondays from 7:00pm – 8:30pm",
-      "email": "celtcubs@gmail.com",
-      "icon": "/images/cub-icon.webp"
-    },
-    {
-      "id": "viking-cubs",
-      "name": "Viking Cub Pack",
-      "sectionSlug": "cubs",
-      "sectionLabel": "Cubs",
-      "ages": "Ages 9–11",
-      "day": "Tuesday",
-      "time": "7:00pm – 8:30pm",
-      "detailTime": "Tuesday nights from 7:00pm – 8:30pm",
-      "email": "vikingcubpack@gmail.com",
-      "icon": "/images/cub-icon.webp"
-    },
-    {
-      "id": "3rd-scouts",
-      "name": "3rd Scout Troop",
-      "sectionSlug": "scouts",
-      "sectionLabel": "Scouts",
-      "ages": "Ages 12–15",
-      "day": "Thursday",
-      "time": "7:45pm – 9:30pm",
-      "detailTime": "Weekly on Thursdays from 7:45pm – 9:30pm",
-      "email": "3rdscoutsdonnybrook@gmail.com",
-      "icon": "/images/scout-icon.webp"
-    },
-    {
-      "id": "dvg",
-      "name": "Donnybrook Venture Group (DVG)",
-      "sectionSlug": "ventures",
-      "sectionLabel": "Ventures",
-      "ages": "Ages 15–18",
-      "day": "Thursday",
-      "time": "8:00pm – 9:30pm",
-      "detailTime": "Thursdays from 8:00pm – 9:30pm",
-      "email": "venturesdonnybrook@gmail.com",
-      "icon": "/images/venture-icon.webp"
-    },
-    {
-      "id": "drc",
-      "name": "Donnybrook Rover Crew (DRC)",
-      "sectionSlug": "rovers",
-      "sectionLabel": "Rovers",
-      "ages": "Ages 18–26",
-      "day": "Monthly / Ad-hoc",
-      "time": "Project & Crew Based",
-      "detailTime": "Regular monthly events and project-based crews around Scouter schedules",
-      "email": "apply@donnybrookleaders.com",
-      "icon": "/images/rover-icon.webp"
     }
   ],
   "sections": [
@@ -148,16 +62,20 @@
       ],
       "units": [
         {
+          "id": "orion-beavers",
           "name": "Orion Beavers",
+          "day": "Wednesday",
+          "time": "6:30pm – 7:30pm",
           "description": "Orion Beavers meet every Wednesday from 6.30pm–7.30pm (up to 7.45pm) at our Scout Hall.",
-          "email": "orionbeavers@gmail.com",
-          "icon": "/images/beavers-icon.webp"
+          "email": "orionbeavers@gmail.com"
         },
         {
+          "id": "oisin-beavers",
           "name": "Oisín Beavers",
+          "day": "Thursday",
+          "time": "6:30pm – 7:30pm",
           "description": "Oisin Beavers meet every Thursday from 6.30pm–7.30pm (up to 7.45pm) at our Scout Hall.",
-          "email": "oisinbeavers@gmail.com",
-          "icon": "/images/beavers-icon.webp"
+          "email": "oisinbeavers@gmail.com"
         }
       ],
       "whatTheyDoTitle": "What do Beavers Do?",
@@ -190,16 +108,20 @@
       ],
       "units": [
         {
-          "name": "Viking Cub Pack",
-          "description": "Viking Cubs meet on Tuesday nights from 7:00pm – 8:30pm at our Scout Hall.",
-          "email": "vikingcubpack@gmail.com",
-          "icon": "/images/cub-icon.webp"
+          "id": "celt-cubs",
+          "name": "Celt Cub Pack",
+          "day": "Monday",
+          "time": "7:00pm – 8:30pm",
+          "description": "Celt Cub Pack meet on Mondays from 7:00pm – 8:30pm at our Scout Hall.",
+          "email": "celtcubs@gmail.com"
         },
         {
-          "name": "Celt Cub Pack",
-          "description": "Celt Cub Pack meet on Mondays from 7:00pm – 8:30pm at our Scout Hall.",
-          "email": "celtcubs@gmail.com",
-          "icon": "/images/cub-icon.webp"
+          "id": "viking-cubs",
+          "name": "Viking Cub Pack",
+          "day": "Tuesday",
+          "time": "7:00pm – 8:30pm",
+          "description": "Viking Cubs meet on Tuesday nights from 7:00pm – 8:30pm at our Scout Hall.",
+          "email": "vikingcubpack@gmail.com"
         }
       ],
       "whatTheyDoTitle": "What do Cubs do?",
@@ -232,10 +154,12 @@
       ],
       "units": [
         {
+          "id": "3rd-scouts",
           "name": "3rd Scout Troop",
+          "day": "Thursday",
+          "time": "7:45pm – 9:30pm",
           "description": "Donnybrook currently has one Scout section in operation, the 3rd Scout troop, who meet weekly on Thursdays from 7:45pm–9:30pm.",
-          "email": "3rdscoutsdonnybrook@gmail.com",
-          "icon": "/images/scout-icon.webp"
+          "email": "3rdscoutsdonnybrook@gmail.com"
         }
       ],
       "whatTheyDoTitle": "What do Scouts do?",
@@ -267,10 +191,12 @@
       ],
       "units": [
         {
-          "name": "DVG (Donnybrook Venture Group)",
+          "id": "dvg",
+          "name": "Donnybrook Venture Group (DVG)",
+          "day": "Thursday",
+          "time": "8:00pm – 9:30pm",
           "description": "Affectionately known as DVG, Donnybrook Venture Group meets on Thursdays from 8:00pm–9:30pm.",
-          "email": "venturesdonnybrook@gmail.com",
-          "icon": "/images/venture-icon.webp"
+          "email": "venturesdonnybrook@gmail.com"
         }
       ],
       "whatTheyDoTitle": "What Do Ventures Do?",
@@ -302,10 +228,12 @@
       ],
       "units": [
         {
-          "name": "DRC (Donnybrook Rover Crew)",
+          "id": "drc",
+          "name": "Donnybrook Rover Crew (DRC)",
+          "day": "Monthly / Ad-hoc",
+          "time": "Project & Crew Based",
           "description": "Donnybrook Rover Crew is one of the largest Groups of Rovers in Ireland and we have a long history of various events and initiatives.",
-          "email": "apply@donnybrookleaders.com",
-          "icon": "/images/rover-icon.webp"
+          "email": "apply@donnybrookleaders.com"
         }
       ],
       "whatTheyDoTitle": "What do Rovers do?",

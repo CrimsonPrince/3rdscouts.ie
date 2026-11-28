@@ -3,6 +3,15 @@ import Layout from '../../layouts/Layout.astro';
 import Hero from '../../components/Hero.astro';
 import SectionCard from '../../components/SectionCard.astro';
 import siteData from '../../data/siteData.json';
+
+const allUnits = siteData.sections.flatMap((section) =>
+  section.units.map((unit) => ({
+    ...unit,
+    sectionSlug: section.slug,
+    ages: section.ageRange,
+    icon: section.icon,
+  })),
+);
 ---
 
 <Layout
@@ -57,7 +66,7 @@ import siteData from '../../data/siteData.json';
       </div>
 
       <div class="grid grid-2">
-        {siteData.units.map((unit) => (
+        {allUnits.map((unit) => (
           <article class="card unit-row-card">
             <div class="card-body unit-row-body">
               <div class="unit-row-icon">

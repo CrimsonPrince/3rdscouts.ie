@@ -2,6 +2,13 @@
 import Layout from '../layouts/Layout.astro';
 import Hero from '../components/Hero.astro';
 import siteData from '../data/siteData.json';
+
+const allUnits = siteData.sections.flatMap((section) =>
+  section.units.map((unit) => ({
+    ...unit,
+    sectionSlug: section.slug,
+  })),
+);
 ---
 
 <Layout
@@ -82,7 +89,7 @@ import siteData from '../data/siteData.json';
         </p>
 
         <div class="directory-list">
-          {siteData.units.map((unit) => (
+          {allUnits.map((unit) => (
             <div class="directory-item">
               <div>
                 <h3>

@@ -2,10 +2,13 @@
 import siteData from '../data/siteData.json';
 
 interface SectionUnit {
+  id: string;
   name: string;
+  day: string;
+  time: string;
   description: string;
   email: string;
-  icon: string;
+  icon?: string;
 }
 
 export interface SectionItem {
@@ -65,7 +68,7 @@ const allSections = siteData.sections;
         <article class="card unit-card">
           <div class="card-body unit-card-body">
             <div class="unit-icon-ring">
-              <img src={unit.icon} alt={`${unit.name} crest`} width="72" height="72" loading="lazy" decoding="async" />
+              <img src={unit.icon ?? section.icon} alt={`${unit.name} crest`} width="72" height="72" loading="lazy" decoding="async" />
             </div>
             <h3>{unit.name}</h3>
             <p>{unit.description}</p>

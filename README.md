@@ -15,7 +15,7 @@ Static website for the **3rd/40th/41st Dublin, Donnybrook Scout Group** (*"All t
 ├── src/
 │   ├── components/          # Header, Footer, Hero, SectionCard, SectionDetail
 │   ├── data/
-│   │   └── siteData.json    # Announcements, 7 units, section details, news, contacts
+│   │   └── siteData.json    # Announcements, sections & units, news, contacts
 │   ├── layouts/
 │   │   └── Layout.astro     # Base HTML layout, metadata, and shared styles
 │   ├── pages/               # File-based Astro routes & legacy WordPress aliases

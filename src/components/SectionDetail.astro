@@ -37,7 +37,7 @@ const allSections = siteData.sections;
 ---
 
 <section class="section-hero" style={`--accent: ${section.accentColor};`}>
-  <img src={section.heroImage} alt={`${section.name} in action`} class="section-hero-bg" />
+  <img src={section.heroImage} alt={`${section.name} in action`} class="section-hero-bg" fetchpriority="high" decoding="async" />
   <div class="section-hero-scrim" aria-hidden="true"></div>
   <div class="container section-hero-inner">
     <div class="section-intro-card">
@@ -65,7 +65,7 @@ const allSections = siteData.sections;
         <article class="card unit-card">
           <div class="card-body unit-card-body">
             <div class="unit-icon-ring">
-              <img src={unit.icon} alt={`${unit.name} crest`} width="72" height="72" />
+              <img src={unit.icon} alt={`${unit.name} crest`} width="72" height="72" loading="lazy" decoding="async" />
             </div>
             <h3>{unit.name}</h3>
             <p>{unit.description}</p>
@@ -82,7 +82,7 @@ const allSections = siteData.sections;
 <section class="section section-alt">
   <div class="container feature-split">
     <div class="feature-media">
-      <img src={section.whatTheyDoImage} alt={section.whatTheyDoTitle} loading="lazy" />
+      <img src={section.whatTheyDoImage} alt={section.whatTheyDoTitle} width="800" height="600" loading="lazy" decoding="async" />
     </div>
     <div class="feature-text">
       <span class="section-eyebrow">Programme &amp; Skills</span>
@@ -97,7 +97,7 @@ const allSections = siteData.sections;
 <section class="section">
   <div class="container feature-split feature-split--reverse">
     <div class="feature-media">
-      <img src={section.activitiesImage} alt={section.activitiesTitle} loading="lazy" />
+      <img src={section.activitiesImage} alt={section.activitiesTitle} width="800" height="600" loading="lazy" decoding="async" />
     </div>
     <div class="feature-text">
       <span class="section-eyebrow">Camps &amp; Adventures</span>

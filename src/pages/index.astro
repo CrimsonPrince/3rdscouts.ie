@@ -21,7 +21,7 @@ const scheduleMap: Record<string, string> = {
 >
   <!-- Hero Section -->
   <section class="home-hero">
-    <img src="/images/hero-home.jpg" alt="Donnybrook Scout Group" class="home-hero-bg" />
+    <img src="/images/hero-home.webp" alt="Donnybrook Scout Group" width="1062" height="800" fetchpriority="high" decoding="async" class="home-hero-bg" />
     <div class="home-hero-overlay" aria-hidden="true"></div>
 
     <div class="container home-hero-grid">
@@ -45,8 +45,9 @@ const scheduleMap: Record<string, string> = {
             <img
               src={mainAnnouncement.image}
               alt="Beaver Scouts Oíche na hÓige"
-              width="120"
-              height="120"
+              width="88"
+              height="88"
+              decoding="async"
             />
           </div>
         )}
@@ -156,7 +157,7 @@ const scheduleMap: Record<string, string> = {
         {siteData.news.map((item) => (
           <article class="card news-card">
             <div class="news-img-wrap">
-              <img src={item.image} alt={item.title} loading="lazy" />
+              <img src={item.image} alt={item.title} width="800" height="600" loading="lazy" decoding="async" />
               <span class="news-tag">{item.tag}</span>
             </div>
             <div class="card-body news-body">

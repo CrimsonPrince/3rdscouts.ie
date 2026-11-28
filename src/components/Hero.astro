@@ -15,7 +15,7 @@ const {
   title,
   subtitle,
   eyebrow,
-  image = '/images/hero-home.jpg',
+  image = '/images/hero-home.webp',
   overlayOpacity = 0.52,
   minHeight = '340px',
   align = 'center',
@@ -28,7 +28,7 @@ const {
   class="hero-banner"
   style={`--hero-min-height: ${minHeight}; --hero-overlay: rgba(15, 23, 42, ${overlayOpacity});`}
 >
-  <img src={image} alt="" class="hero-bg" aria-hidden="true" />
+  <img src={image} alt="" class="hero-bg" aria-hidden="true" fetchpriority="high" decoding="async" />
   <div class="hero-overlay" aria-hidden="true"></div>
   <div class:list={['container hero-content', { 'hero-content--left': align === 'left' }]}>
     {eyebrow && <span class="hero-eyebrow">{eyebrow}</span>}

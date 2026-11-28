@@ -68,7 +68,7 @@
       "time": "6:30pm – 7:30pm",
       "detailTime": "Every Thursday from 6:30–7:45pm at our Scout Hall",
       "email": "oisinbeavers@gmail.com",
-      "icon": "/images/beaver-icon.png"
+      "icon": "/images/beavers-icon.png"
     },
     {
       "id": "celt-cubs",
@@ -138,7 +138,7 @@
       "heading": "Beavers",
       "ageRange": "Ages 6–8",
       "accentColor": "#006ddf",
-      "icon": "/images/beaver-icon.png",
+      "icon": "/images/beavers-icon.png",
       "heroImage": "/images/beavers-hero.jpg",
       "shortDescription": "Scouting Ireland's youngest section for ages 6–8, focusing on fun, friendship, games, and first outdoor adventures across two Colonies.",
       "introParagraphs": [
@@ -151,13 +151,13 @@
           "name": "Orion Beavers",
           "description": "Orion Beavers meet every Wednesday from 6.30pm–7.30pm (up to 7.45pm) at our Scout Hall.",
           "email": "orionbeavers@gmail.com",
-          "icon": "/images/beaver-scouts.jpg"
+          "icon": "/images/beaver-icon.png"
         },
         {
           "name": "Oisín Beavers",
           "description": "Oisin Beavers meet every Thursday from 6.30pm–7.30pm (up to 7.45pm) at our Scout Hall.",
           "email": "oisinbeavers@gmail.com",
-          "icon": "/images/beaver-icon.png"
+          "icon": "/images/beavers-icon.png"
         }
       ],
       "whatTheyDoTitle": "What do Beavers Do?",

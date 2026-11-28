@@ -18,10 +18,11 @@ const scheduleMap: Record<string, string> = {
 <Layout
   title={`${siteData.group.name} – ${siteData.group.tagline}`}
   transparentHeader={true}
+  preloadImage="/images/hero-home.webp"
 >
   <!-- Hero Section -->
   <section class="home-hero">
-    <img src="/images/hero-home.webp" alt="Donnybrook Scout Group" width="1062" height="800" fetchpriority="high" decoding="async" class="home-hero-bg" />
+    <img src="/images/hero-home.webp" alt="Donnybrook Scout Group" width="900" height="678" fetchpriority="high" decoding="sync" class="home-hero-bg" />
     <div class="home-hero-overlay" aria-hidden="true"></div>
 
     <div class="container home-hero-grid">

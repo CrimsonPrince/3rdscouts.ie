@@ -37,7 +37,7 @@ const allSections = siteData.sections;
 ---
 
 <section class="section-hero" style={`--accent: ${section.accentColor};`}>
-  <img src={section.heroImage} alt={`${section.name} in action`} class="section-hero-bg" fetchpriority="high" decoding="async" />
+  <img src={section.heroImage} alt={`${section.name} in action`} class="section-hero-bg" fetchpriority="high" decoding="sync" />
   <div class="section-hero-scrim" aria-hidden="true"></div>
   <div class="container section-hero-inner">
     <div class="section-intro-card">

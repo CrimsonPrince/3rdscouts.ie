@@ -18,12 +18,12 @@ Static website for the **3rd/40th/41st Dublin, Donnybrook Scout Group** (*"All t
 │   │   └── siteData.json    # Announcements, sections & units, news, contacts
 │   ├── layouts/
 │   │   └── Layout.astro     # Base HTML layout, metadata, and shared styles
-│   ├── pages/               # File-based Astro routes & legacy WordPress aliases
+│   ├── pages/               # File-based Astro routes
 │   │   ├── index.astro
-│   │   ├── about.astro      # (alias: /325-2)
+│   │   ├── about.astro
 │   │   ├── join-us.astro
-│   │   ├── contact.astro    # (alias: /contact-us)
-│   │   ├── volunteering.astro # (alias: /volunteering-with-us)
+│   │   ├── contact.astro
+│   │   ├── volunteering.astro
 │   │   ├── our-hall.astro
 │   │   └── sections/
 │   │       ├── index.astro

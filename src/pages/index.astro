@@ -45,7 +45,7 @@ const scheduleMap: Record<string, string> = {
           <div class="announcement-emblem">
             <img
               src={mainAnnouncement.image}
-              alt="Beaver Scouts Oíche na hÓige"
+              alt={mainAnnouncement.title}
               width="88"
               height="88"
               decoding="async"
@@ -63,8 +63,8 @@ const scheduleMap: Record<string, string> = {
         </ul>
         <a
           href={mainAnnouncement.ctaUrl}
-          target="_blank"
-          rel="noopener noreferrer"
+          target={mainAnnouncement.ctaUrl.startsWith('http') ? '_blank' : undefined}
+          rel={mainAnnouncement.ctaUrl.startsWith('http') ? 'noopener noreferrer' : undefined}
           class="btn btn-primary announcement-btn"
         >
           {mainAnnouncement.ctaLabel} &rarr;

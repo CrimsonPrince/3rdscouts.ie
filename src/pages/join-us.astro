@@ -7,6 +7,7 @@ import siteData from '../data/siteData.json';
 <Layout
   title={`Join Us – ${siteData.group.name}`}
   description="Apply to join 3rd/40th/41st Dublin Donnybrook Scout Group as a youth member or adult volunteer, or check on our waiting list."
+  preloadImage="/images/hero-join.webp"
 >
   <Hero
     title="Joining Our Group"
@@ -73,6 +74,7 @@ import siteData from '../data/siteData.json';
                   class="form-control"
                   placeholder="E.g. John Doe"
                   autocomplete="name"
+                  enterkeyhint="next"
                   required
                 />
               </div>
@@ -88,6 +90,7 @@ import siteData from '../data/siteData.json';
                   class="form-control"
                   placeholder="E.g. john@doe.com"
                   autocomplete="email"
+                  enterkeyhint="next"
                   required
                 />
               </div>
@@ -105,6 +108,7 @@ import siteData from '../data/siteData.json';
                   class="form-control"
                   placeholder="E.g. 086 999 9999"
                   autocomplete="tel"
+                  enterkeyhint="next"
                   required
                 />
               </div>
@@ -120,6 +124,7 @@ import siteData from '../data/siteData.json';
                   class="form-control"
                   placeholder="99 Brookvale Road"
                   autocomplete="street-address"
+                  enterkeyhint="next"
                   required
                 />
               </div>
@@ -136,6 +141,8 @@ import siteData from '../data/siteData.json';
                   type="text"
                   class="form-control"
                   placeholder="E.g. John"
+                  autocomplete="given-name"
+                  enterkeyhint="next"
                   required
                 />
               </div>
@@ -150,6 +157,8 @@ import siteData from '../data/siteData.json';
                   type="text"
                   class="form-control"
                   placeholder="E.g. Doe"
+                  autocomplete="family-name"
+                  enterkeyhint="next"
                   required
                 />
               </div>
@@ -164,6 +173,7 @@ import siteData from '../data/siteData.json';
                 name="Child's Date Of Birth"
                 type="date"
                 class="form-control"
+                enterkeyhint="next"
                 required
               />
               <span class="form-hint">
@@ -181,6 +191,7 @@ import siteData from '../data/siteData.json';
                   id="youth-hear"
                   name="How did you hear of us"
                   class="form-control"
+                  enterkeyhint="next"
                   required
                 ></textarea>
               </div>
@@ -193,6 +204,7 @@ import siteData from '../data/siteData.json';
                   id="youth-connection"
                   name="Connection to the Group"
                   class="form-control"
+                  enterkeyhint="next"
                 ></textarea>
               </div>
             </div>
@@ -205,6 +217,7 @@ import siteData from '../data/siteData.json';
                 id="youth-medical"
                 name="Medical or other considerations"
                 class="form-control"
+                enterkeyhint="next"
               ></textarea>
               <span class="form-hint">
                 Donnybrook Scout Group is welcome to ALL regardless of race, gender, religion, or
@@ -221,6 +234,7 @@ import siteData from '../data/siteData.json';
                 name="Willing to volunteer"
                 class="form-control"
                 placeholder="Families who offer to get involved get preference on our Waiting List. Our Group is entirely volunteer-run."
+                enterkeyhint="send"
                 required
               ></textarea>
             </div>
@@ -269,6 +283,7 @@ import siteData from '../data/siteData.json';
                   class="form-control"
                   placeholder="E.g. John"
                   autocomplete="name"
+                  enterkeyhint="next"
                   required
                 />
               </div>
@@ -284,6 +299,7 @@ import siteData from '../data/siteData.json';
                   class="form-control"
                   placeholder="E.g. john@doe.com"
                   autocomplete="email"
+                  enterkeyhint="next"
                   required
                 />
               </div>
@@ -300,6 +316,7 @@ import siteData from '../data/siteData.json';
                 class="form-control"
                 placeholder="E.g. 086 999 9999"
                 autocomplete="tel"
+                enterkeyhint="next"
                 required
               />
             </div>
@@ -313,6 +330,7 @@ import siteData from '../data/siteData.json';
                 name="Why do you want to join"
                 class="form-control"
                 placeholder="Enter your message..."
+                enterkeyhint="next"
                 required
               ></textarea>
             </div>
@@ -327,6 +345,7 @@ import siteData from '../data/siteData.json';
                   name="Previous experience"
                   class="form-control"
                   maxlength="180"
+                  enterkeyhint="next"
                   required
                 ></textarea>
                 <span class="form-hint">Max 180 characters.</span>
@@ -341,6 +360,7 @@ import siteData from '../data/siteData.json';
                   name="Availability"
                   class="form-control"
                   maxlength="180"
+                  enterkeyhint="send"
                   required
                 ></textarea>
                 <span class="form-hint">Max 180 characters.</span>

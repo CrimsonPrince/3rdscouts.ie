@@ -35,12 +35,21 @@ interface Props {
   section: SectionItem;
 }
 
+const SECTION_HERO_DIMENSIONS: Record<string, { width: number; height: number }> = {
+  '/images/beavers-hero.webp': { width: 1200, height: 900 },
+  '/images/cubs-hero.webp': { width: 1200, height: 675 },
+  '/images/scouts-hero.webp': { width: 1024, height: 768 },
+  '/images/ventures-hero.webp': { width: 1200, height: 904 },
+  '/images/rovers-hero.webp': { width: 960, height: 636 },
+};
+
 const { section } = Astro.props;
 const allSections = siteData.sections;
+const heroDims = SECTION_HERO_DIMENSIONS[section.heroImage] ?? { width: 1200, height: 800 };
 ---
 
 <section class="section-hero" style={`--accent: ${section.accentColor};`}>
-  <img src={section.heroImage} alt={`${section.name} in action`} class="section-hero-bg" fetchpriority="high" decoding="sync" />
+  <img src={section.heroImage} alt={`${section.name} in action`} width={heroDims.width} height={heroDims.height} class="section-hero-bg" fetchpriority="high" decoding="sync" />
   <div class="section-hero-scrim" aria-hidden="true"></div>
   <div class="container section-hero-inner">
     <div class="section-intro-card">
@@ -68,7 +77,7 @@ const allSections = siteData.sections;
         <article class="card unit-card">
           <div class="card-body unit-card-body">
             <div class="unit-icon-ring">
-              <img src={unit.icon ?? section.icon} alt={`${unit.name} crest`} width="72" height="72" loading="lazy" decoding="async" />
+              <img src={unit.icon ?? section.icon} alt={`${unit.name} crest`} width="72" height="72" decoding="async" />
             </div>
             <h3>{unit.name}</h3>
             <p>{unit.description}</p>

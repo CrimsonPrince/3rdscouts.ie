@@ -4,6 +4,8 @@ interface Props {
   subtitle?: string;
   eyebrow?: string;
   image?: string;
+  imageWidth?: number;
+  imageHeight?: number;
   overlayOpacity?: number;
   minHeight?: string;
   align?: 'center' | 'left';
@@ -11,24 +13,39 @@ interface Props {
   ctaHref?: string;
 }
 
+const HERO_DIMENSIONS: Record<string, { width: number; height: number }> = {
+  '/images/hero-home.webp': { width: 900, height: 678 },
+  '/images/hero-about.webp': { width: 1063, height: 800 },
+  '/images/hero-hall.webp': { width: 1200, height: 675 },
+  '/images/hero-join.webp': { width: 851, height: 315 },
+  '/images/hero-sections.webp': { width: 1208, height: 800 },
+  '/images/hero-volunteering.webp': { width: 664, height: 800 },
+};
+
 const {
   title,
   subtitle,
   eyebrow,
   image = '/images/hero-home.webp',
+  imageWidth,
+  imageHeight,
   overlayOpacity = 0.52,
   minHeight = '340px',
   align = 'center',
   ctaLabel,
   ctaHref,
 } = Astro.props;
+
+const fallbackDims = HERO_DIMENSIONS[image] ?? { width: 1200, height: 800 };
+const resolvedWidth = imageWidth ?? fallbackDims.width;
+const resolvedHeight = imageHeight ?? fallbackDims.height;
 ---
 
 <section
   class="hero-banner"
   style={`--hero-min-height: ${minHeight}; --hero-overlay: rgba(15, 23, 42, ${overlayOpacity});`}
 >
-  <img src={image} alt="" class="hero-bg" aria-hidden="true" fetchpriority="high" decoding="sync" />
+  <img src={image} alt="" width={resolvedWidth} height={resolvedHeight} class="hero-bg" aria-hidden="true" fetchpriority="high" decoding="sync" />
   <div class="hero-overlay" aria-hidden="true"></div>
   <div class:list={['container hero-content', { 'hero-content--left': align === 'left' }]}>
     {eyebrow && <span class="hero-eyebrow">{eyebrow}</span>}

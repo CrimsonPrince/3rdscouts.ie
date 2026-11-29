@@ -17,6 +17,8 @@ const allUnits = siteData.sections.flatMap((section) =>
 <Layout
   title="Our Sections – 3rd/40th/41st Dublin, Donnybrook Scout Group"
   description="Explore all 7 active sections in Donnybrook Scout Group across Beavers, Cubs, Scouts, Ventures, and Rovers, with weekly meeting times and leader contacts."
+  preloadImage="/images/hero-sections.webp"
+  pageType="CollectionPage"
 >
   <Hero
     title="Our Sections"
@@ -39,7 +41,7 @@ const allUnits = siteData.sections.flatMap((section) =>
       </div>
 
       <div class="sections-grid">
-        {siteData.sections.map((section) => (
+        {siteData.sections.map((section, index) => (
           <SectionCard
             title={section.name}
             ageRange={section.ageRange}
@@ -47,6 +49,7 @@ const allUnits = siteData.sections.flatMap((section) =>
             href={`/sections/${section.slug}/`}
             icon={section.icon}
             accentColor={section.accentColor}
+            eager={index < 2}
           />
         ))}
       </div>

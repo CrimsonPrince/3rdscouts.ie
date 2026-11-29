@@ -20,6 +20,7 @@ const { section } = Astro.props;
 <Layout
   title={`${section.name} (${section.ageRange}) – ${siteData.group.name}`}
   description={section.shortDescription}
+  preloadImage={section.heroImage}
 >
   <SectionDetail section={section} />
 </Layout>

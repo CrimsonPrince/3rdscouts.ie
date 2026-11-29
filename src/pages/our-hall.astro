@@ -7,6 +7,7 @@ import siteData from '../data/siteData.json';
 <Layout
   title={`Our Scout Hall – ${siteData.group.name}`}
   description="Our Scout Hall on Brookvale Road, Donnybrook, Dublin 4 has been our home since the 1950s. Learn about our facilities, accessibility, parking, and hall bookings."
+  preloadImage="/images/hero-hall.webp"
 >
   <Hero
     title="Our Scout Hall"
@@ -78,6 +79,7 @@ import siteData from '../data/siteData.json';
               type="text"
               class="form-control"
               autocomplete="name"
+              enterkeyhint="next"
               required
             />
           </div>
@@ -94,6 +96,7 @@ import siteData from '../data/siteData.json';
                 class="form-control"
                 placeholder="E.g. john@doe.com"
                 autocomplete="email"
+                enterkeyhint="next"
                 required
               />
             </div>
@@ -109,6 +112,7 @@ import siteData from '../data/siteData.json';
                 class="form-control"
                 placeholder="E.g. 086 999 9999"
                 autocomplete="tel"
+                enterkeyhint="next"
                 required
               />
             </div>
@@ -123,6 +127,7 @@ import siteData from '../data/siteData.json';
               name="Dates requested"
               class="form-control"
               maxlength="180"
+              enterkeyhint="next"
               required
             ></textarea>
             <span class="form-hint">Max 180 characters.</span>
@@ -137,6 +142,7 @@ import siteData from '../data/siteData.json';
               name="Number of attendees"
               type="text"
               class="form-control"
+              enterkeyhint="send"
               required
             />
           </div>
@@ -156,10 +162,10 @@ import siteData from '../data/siteData.json';
       </div>
       <div class="gallery-grid">
         <div class="gallery-item">
-          <img src="/images/hall-1.webp" alt="Scout Hall exterior and grounds" width="800" height="600" loading="lazy" decoding="async" />
+          <img src="/images/hall-1.webp" alt="Scout Hall exterior and grounds" width="800" height="600" decoding="async" />
         </div>
         <div class="gallery-item">
-          <img src="/images/hall-2.webp" alt="Scout Hall interior activities" width="800" height="600" loading="lazy" decoding="async" />
+          <img src="/images/hall-2.webp" alt="Scout Hall interior activities" width="800" height="600" decoding="async" />
         </div>
         <div class="gallery-item">
           <img src="/images/hall-3.webp" alt="Scout Hall evening meeting" width="800" height="600" loading="lazy" decoding="async" />

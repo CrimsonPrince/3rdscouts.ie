@@ -9,6 +9,8 @@ interface Props {
   description?: string;
   transparentHeader?: boolean;
   preloadImage?: string;
+  ogImage?: string;
+  pageType?: 'WebPage' | 'AboutPage' | 'ContactPage' | 'CollectionPage';
 }
 
 const {
@@ -16,11 +18,60 @@ const {
   description = '3rd/40th/41st Dublin, Donnybrook Scout Group ("All the Red Ties"). Founded in 1927 on Brookvale Road, Dublin 4, delivering Scouting for young people aged 6–26.',
   transparentHeader = false,
   preloadImage,
+  ogImage = preloadImage ?? '/images/hero-home.webp',
+  pageType = 'WebPage',
 } = Astro.props;
 
 const canonicalPath = Astro.url.pathname.endsWith('/')
   ? Astro.url.pathname
   : `${Astro.url.pathname}/`;
+const siteOrigin = Astro.site?.origin ?? 'https://test.3rdscouts.ie';
+const canonicalUrl = new URL(canonicalPath, siteOrigin).href;
+const ogImageUrl = new URL(ogImage, siteOrigin).href;
+
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization',
+      '@id': `${siteOrigin}/#organization`,
+      name: siteData.group.name,
+      alternateName: siteData.group.tagline,
+      url: `${siteOrigin}/`,
+      logo: `${siteOrigin}/images/logo.webp`,
+      foundingDate: String(siteData.group.founded),
+      email: siteData.group.emails.groupLeader,
+      sameAs: [siteData.group.social.facebook, siteData.group.social.instagram],
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'The Scout Hall, Brookvale Road',
+        addressLocality: 'Donnybrook',
+        addressRegion: 'Dublin',
+        postalCode: 'D04 PV32',
+        addressCountry: 'IE',
+      },
+    },
+    {
+      '@type': 'WebSite',
+      '@id': `${siteOrigin}/#website`,
+      url: `${siteOrigin}/`,
+      name: siteData.group.name,
+      publisher: { '@id': `${siteOrigin}/#organization` },
+    },
+    {
+      '@type': pageType,
+      '@id': `${canonicalUrl}#webpage`,
+      url: canonicalUrl,
+      name: title,
+      description,
+      isPartOf: { '@id': `${siteOrigin}/#website` },
+      about: { '@id': `${siteOrigin}/#organization` },
+      ...(pageType === 'AboutPage' || pageType === 'ContactPage'
+        ? { mainEntity: { '@id': `${siteOrigin}/#organization` } }
+        : {}),
+    },
+  ],
+};
 ---
 
 <!doctype html>
@@ -31,29 +82,21 @@ const canonicalPath = Astro.url.pathname.endsWith('/')
     <meta name="generator" content={Astro.generator} />
     <title>{title}</title>
     <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content={`https://3rdscouts.ie${canonicalPath}`} />
+    <meta property="og:site_name" content={siteData.group.name} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content={ogImageUrl} />
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
     {preloadImage && <link rel="preload" as="image" href={preloadImage} fetchpriority="high" />}
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap"
-      rel="stylesheet"
-      media="print"
-      onload="this.media='all'"
-    />
-    <noscript>
-      <link
-        href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap"
-        rel="stylesheet"
-      />
-    </noscript>
+    <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>

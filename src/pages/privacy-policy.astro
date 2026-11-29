@@ -1,0 +1,108 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
+import siteData from '../data/siteData.json';
+---
+
+<Layout
+  title={`Privacy Policy – ${siteData.group.name}`}
+  description="Privacy notice for 3rd/40th/41st Dublin, Donnybrook Scout Group explaining how we handle membership applications, hall booking enquiries, and GDPR rights."
+  preloadImage="/images/hero-about.webp"
+>
+  <Hero
+    title="Privacy Policy"
+    subtitle="How 3rd/40th/41st Dublin, Donnybrook Scout Group handles personal data."
+    eyebrow="GDPR & Data Protection"
+    image="/images/hero-about.webp"
+    minHeight="280px"
+  />
+
+  <section class="section">
+    <div class="container privacy-content">
+      <div class="card policy-card">
+        <div class="card-body">
+          <h2>1. Who We Are</h2>
+          <p>
+            This website is operated by the <strong>{siteData.group.name}</strong> (<em>"{siteData.group.tagline}"</em>),
+            a registered charity (CHY ID: {siteData.group.chyId}) based at {siteData.group.address} and a member
+            group of Scouting Ireland.
+          </p>
+
+          <h2>2. Information We Collect</h2>
+          <p>
+            We do not use advertising trackers or third-party analytics cookies. We only collect personal
+            information that you voluntarily provide when you:
+          </p>
+          <ul>
+            <li>Submit a Youth Member Application or Adult Volunteer Application on our <a href="/join-us/">Join Us page</a>.</li>
+            <li>Submit a Scout Hall Booking Enquiry on <a href="/our-hall/">Our Scout Hall page</a>.</li>
+            <li>Send an enquiry via our <a href="/contact/">Contact Us page</a> or email our leaders directly.</li>
+          </ul>
+
+          <h2>3. How We Use Your Information</h2>
+          <p>Information submitted to the Group is used strictly for:</p>
+          <ul>
+            <li>Managing section waiting lists and youth membership placements.</li>
+            <li>Coordinating adult volunteer onboarding, training, and Scouting Ireland Garda vetting.</li>
+            <li>Responding to Scout Hall hire requests and general enquiries.</li>
+          </ul>
+          <p>We never sell, rent, or share your personal details with third parties for marketing purposes.</p>
+
+          <h2>4. Data Storage &amp; Retention</h2>
+          <p>
+            Enquiries and applications are received by our volunteer leadership team (and, when enabled, stored
+            in our Group Google Workspace account) and retained only for as long as needed to administer
+            waiting lists, active membership, or hall bookings.
+          </p>
+
+          <h2>5. Your Rights Under GDPR</h2>
+          <p>
+            Under the General Data Protection Regulation (GDPR), you have the right to access, correct, or
+            request deletion of your personal data at any time. To exercise these rights or ask a question about
+            this notice, please email our Group Leader at{' '}
+            <a href={`mailto:${siteData.group.emails.groupLeader}`}>{siteData.group.emails.groupLeader}</a>{' '}
+            or membership team at{' '}
+            <a href={`mailto:${siteData.group.emails.apply}`}>{siteData.group.emails.apply}</a>. You also have
+            the right to lodge a complaint with the Irish Data Protection Commission.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .privacy-content {
+    max-width: 820px;
+  }
+
+  .policy-card h2 {
+    font-size: 1.25rem;
+    margin-top: 1.5rem;
+    margin-bottom: 0.6rem;
+    text-transform: uppercase;
+  }
+
+  .policy-card h2:first-child {
+    margin-top: 0;
+  }
+
+  .policy-card ul {
+    margin-top: 0;
+    margin-bottom: 1rem;
+    padding-left: 1.35rem;
+  }
+
+  .policy-card li {
+    margin-bottom: 0.35rem;
+  }
+
+  .policy-card p:last-child {
+    margin-bottom: 0;
+  }
+
+  .policy-card a {
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+</style>

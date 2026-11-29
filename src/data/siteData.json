@@ -56,9 +56,9 @@
       "heroImage": "/images/beavers-hero.webp",
       "shortDescription": "Scouting Ireland's youngest section for ages 6–8, focusing on fun, friendship, games, and first outdoor adventures across two Colonies.",
       "introParagraphs": [
-        "Beaver Scouts are Scouting Ireland’s youngest age group. They run from aged 6 up until a child’s 9th birthday where they link to Cub Scouts.",
-        "A Group of Beaver Scouts is called a Colony, and Beavers form small groups within the Colony called Lodges. Each Lodge normally also has a Lodge Leader, an older Beaver who can help to support and guide the others.",
-        "Donnybrook Scout Group currently operates two Beaver colonies."
+        "Our youngest age group welcomes children from age 6 up until their 9th birthday, when they link to the next section.",
+        "A Colony is divided into smaller teams called Lodges. Each Lodge normally has a Lodge Leader—an older member who helps support and guide the newer children.",
+        "Donnybrook currently operates two thriving Colonies."
       ],
       "units": [
         {
@@ -66,7 +66,7 @@
           "name": "Orion Beavers",
           "day": "Wednesday",
           "time": "6:30pm – 7:30pm",
-          "description": "Orion Beavers meet every Wednesday from 6.30pm–7.30pm (up to 7.45pm) at our Scout Hall.",
+          "description": "Orion meets every Wednesday from 6.30pm–7.30pm (up to 7.45pm) at our Scout Hall.",
           "email": "orionbeavers@gmail.com"
         },
         {
@@ -74,23 +74,23 @@
           "name": "Oisín Beavers",
           "day": "Thursday",
           "time": "6:30pm – 7:30pm",
-          "description": "Oisin Beavers meet every Thursday from 6.30pm–7.30pm (up to 7.45pm) at our Scout Hall.",
+          "description": "Oisín meets every Thursday from 6.30pm–7.30pm (up to 7.45pm) at our Scout Hall.",
           "email": "oisinbeavers@gmail.com"
         }
       ],
-      "whatTheyDoTitle": "What do Beavers Do?",
+      "whatTheyDoTitle": "What Happens at Weekly Meetings?",
       "whatTheyDoParagraphs": [
-        "Our Beaver Colonies meet once a week during school terms. At meetings they play team games and learn Scouting skills like hiking, camping, knots, first aid, cooking and more.",
-        "Beavers go on outdoor adventures – walks, treasure hunts, one or two night camps, litter-picking, parading on Saint Patrick’s Day, slumber parties in Scout Dens and more."
+        "Our Colonies meet once a week during school terms. At weekly sessions, children play team games and learn practical Scouting skills like hiking, camping, knots, first aid, and cooking.",
+        "Younger members go on outdoor adventures – nature walks, treasure hunts, one- or two-night camps, litter-picking, parading on Saint Patrick’s Day, and slumber parties in local Scout Dens."
       ],
       "whatTheyDoImage": "/images/beavers-1.webp",
-      "activitiesTitle": "How often do Beavers go on activities?",
+      "activitiesTitle": "How Often Are Trips & Camps Held?",
       "activitiesParagraphs": [
-        "Our Beaver Colonies are very active. They normally go on overnights to local Scout Dens once or twice a year. All of this is done to prepare them for a big camp for two nights, normally in May or June.",
-        "In between their camps, Beavers will do activities down in the hall, go on hikes, participate in events with the wider Group and much more. You can typically expect a Beaver activity every 6 weeks."
+        "Both Colonies are very active and normally go on overnights to local Scout Dens once or twice a year. Everything builds towards a two-night summer camp, usually in May or June.",
+        "Between camps, the children enjoy activities around the hall, weekend hikes, and wider Group events—typically getting out on an adventure every 6 weeks."
       ],
       "activitiesImage": "/images/beavers-2.webp",
-      "ctaTitle": "Interested in Joining our Beavers?"
+      "ctaTitle": "Interested in Joining a Colony?"
     },
     {
       "slug": "cubs",
@@ -102,9 +102,9 @@
       "heroImage": "/images/cubs-hero.webp",
       "shortDescription": "For ages 9–11, building teamwork in Sixes through hill walks, camping, cooking, knots, and our annual Pack Holiday across two Packs.",
       "introParagraphs": [
-        "Cub Scouts is Scouting Ireland’s second age group. They run from age 9 up to a child’s 12th birthday where they link to Scouts.",
-        "A Group of Cubs is called a Pack, and within the Pack there are normally small Groups called “Sixes”. Each Six will have a Sixer, usually an older child who is able to guide and support the others, and a Seconder to assist the Sixer.",
-        "Donnybrook has two Cub packs in operation."
+        "Scouting Ireland’s second age group welcomes young people from age 9 up to their 12th birthday, when they link onward to the Scout Troop.",
+        "A section is called a Pack, and within each Pack members form smaller teams called “Sixes”. Every Six has an older Sixer who guides and supports the group, alongside a Seconder.",
+        "Donnybrook operates two active Packs."
       ],
       "units": [
         {
@@ -112,7 +112,7 @@
           "name": "Celt Cub Pack",
           "day": "Monday",
           "time": "7:00pm – 8:30pm",
-          "description": "Celt Cub Pack meet on Mondays from 7:00pm – 8:30pm at our Scout Hall.",
+          "description": "Celt meets on Mondays from 7:00pm – 8:30pm at our Brookvale Road Scout Hall.",
           "email": "celtcubs@gmail.com"
         },
         {
@@ -120,23 +120,23 @@
           "name": "Viking Cub Pack",
           "day": "Tuesday",
           "time": "7:00pm – 8:30pm",
-          "description": "Viking Cubs meet on Tuesday nights from 7:00pm – 8:30pm at our Scout Hall.",
+          "description": "Viking meets on Tuesday nights from 7:00pm – 8:30pm at our Brookvale Road Scout Hall.",
           "email": "vikingcubpack@gmail.com"
         }
       ],
-      "whatTheyDoTitle": "What do Cubs do?",
+      "whatTheyDoTitle": "Programme & Skills",
       "whatTheyDoParagraphs": [
-        "Cub Scouts are aged 9 to 11 and typically meet once a week during school terms. At meetings they play team games and learn Scouting skills like hiking, camping, knots, first aid, cooking and more.",
-        "The real adventure is in the outdoors – hill walks up mountains, treasure hunts, one, two or three night camps, litter-picking, parading on Saint Patrick’s Day, hostel trips, and sometimes overseas trips."
+        "Members aged 9 to 11 meet once a week during school terms. Evening sessions mix energetic team games with core outdoor skills like hiking, pitching tents, knots, first aid, and camp cooking.",
+        "The real adventure is outdoors – hill walks in the Dublin and Wicklow mountains, treasure hunts, one- to three-night camps, litter-picking, Saint Patrick’s Day parades, hostel stays, and occasional overseas trips."
       ],
       "whatTheyDoImage": "/images/cubs-1.webp",
-      "activitiesTitle": "Cub Activities",
+      "activitiesTitle": "Camps & Pack Holidays",
       "activitiesParagraphs": [
-        "Our Cub Packs are very active and are always up to something. They normally go on camps 3–4 times a year and some day trips besides. They will also go on a Pack Holiday annually, usually about a week in length.",
-        "In between their camps, Cubs will do activities down in the hall, go on hikes, participate in events with the wider Group and much more. You can typically expect a Cub activity every 6 weeks."
+        "Both Packs have busy calendars and normally go camping 3–4 times a year alongside day trips. Every year they also head away for a week-long Pack Holiday.",
+        "In between residential camps, Sixes enjoy hall nights, day hikes, and wider Group gatherings—with a major outing typically every 6 weeks."
       ],
       "activitiesImage": "/images/cubs-2.webp",
-      "ctaTitle": "Interested in Joining our Cubs?"
+      "ctaTitle": "Interested in Joining a Pack?"
     },
     {
       "slug": "scouts",
@@ -148,9 +148,9 @@
       "heroImage": "/images/scouts-hero.webp",
       "shortDescription": "The 3rd Scout Troop (ages 12–15) champions patrol leadership, mountain hiking, water activities, Phoenix Challenge, and 10-day Annual Camp.",
       "introParagraphs": [
-        "The age group the whole movement was named for! Scouts run from aged 12 up until about 15, where they link to Venture Scouts.",
-        "A Group of Scouts is called a Troop. Within a Scout Troop you will find smaller Groups of 7–8 young people called Patrols, usually led by a Patrol Leader picked by the adult leadership team, and an Assistant Patrol Leader.",
-        "The Patrol is the lifeblood of the troop! Scouts will sleep and eat with their patrols, as well as do activities together."
+        "The section the entire movement was named for runs from age 12 up until about 15, when members link onward to Ventures.",
+        "A unit is called a Troop, made up of smaller groups of 7–8 young people called Patrols. Each Patrol is led by a Patrol Leader and an Assistant Patrol Leader.",
+        "The Patrol is the lifeblood of the Troop—members pitch tents, cook, sleep, and take on challenges together in their teams."
       ],
       "units": [
         {
@@ -158,23 +158,23 @@
           "name": "3rd Scout Troop",
           "day": "Thursday",
           "time": "7:45pm – 9:30pm",
-          "description": "Donnybrook currently has one Scout section in operation, the 3rd Scout troop, who meet weekly on Thursdays from 7:45pm–9:30pm.",
+          "description": "Donnybrook’s 3rd Troop meets weekly on Thursdays from 7:45pm–9:30pm at Brookvale Road.",
           "email": "3rdscoutsdonnybrook@gmail.com"
         }
       ],
       "whatTheyDoTitle": "What do Scouts do?",
       "whatTheyDoParagraphs": [
-        "They typically meet once a week during school terms, and sometimes during school holidays. At meetings they develop their leadership and life skills. They learn Scouting skills like hiking, hill-walking, camping, knots, first aid, cooking and more.",
-        "The real adventure is in the outdoors – mountain hiking, water-based activities, mini-expeditions, camps from one to fourteen nights in length, and community events that encourage active citizenship. Scouts love being in the outdoors."
+        "Young people in the 3rd Troop (ages 12–15) typically meet once a week during school terms, and sometimes during school holidays. At weekly meetings they develop leadership and practical life skills including hiking, hill-walking, camping, knots, first aid, and outdoor cooking.",
+        "The real adventure happens outdoors – mountain expeditions, water-based activities, mini-expeditions, camps lasting from one to fourteen nights, and community initiatives that foster active citizenship."
       ],
       "whatTheyDoImage": "/images/scouts-1.webp",
-      "activitiesTitle": "Scout Activities",
+      "activitiesTitle": "Troop Activities & Annual Camp",
       "activitiesParagraphs": [
-        "Our Scouts are always up to something depending on their interest! They normally go on camps 5–6 times a year and some day trips besides. They will also go on an Annual Camp in the summertime annually, usually about 10 days in length.",
-        "In between their camps, Scouts will do activities down in the hall, go on hikes, participate in events with the wider Group and much more. You can typically expect a Scout activity of some kind once a month."
+        "Patrols keep a packed schedule shaped by their own interests, typically camping 5–6 times a year alongside day hikes and county competitions like the Dodder Cup and Phoenix Challenge. Every summer features an Annual Camp lasting around 10 days.",
+        "Between camps, members take part in hall sessions, hill walks, and wider Group events—with a major outing taking place roughly once a month."
       ],
       "activitiesImage": "/images/scouts-2.webp",
-      "ctaTitle": "Interested in Joining our Scouts?"
+      "ctaTitle": "Interested in Joining the Troop?"
     },
     {
       "slug": "ventures",
@@ -186,8 +186,8 @@
       "heroImage": "/images/ventures-hero.webp",
       "shortDescription": "Self-governing youth unit (ages 15–18) affectionately known as DVG—planning expeditions, community service, and international summer camps.",
       "introParagraphs": [
-        "Ventures are from aged 15 up until their 18th birthday, where they age out and link to Rovers.",
-        "Venture Units are normally comprised of 15–20 young people, sometimes organised into Crews. Ventures are usually self-governing with an elected Executive that has a Chair, Treasurer, Secretary and EQM."
+        "Our 15–18 section welcomes teenagers from age 15 up until their 18th birthday, when they age out and link to Rovers.",
+        "Units normally comprise 15–20 young people, sometimes organised into Crews, and are self-governing with an elected Executive including a Chair, Treasurer, Secretary, and EQM."
       ],
       "units": [
         {
@@ -195,23 +195,23 @@
           "name": "Donnybrook Venture Group (DVG)",
           "day": "Thursday",
           "time": "8:00pm – 9:30pm",
-          "description": "Affectionately known as DVG, Donnybrook Venture Group meets on Thursdays from 8:00pm–9:30pm.",
+          "description": "Affectionately known as DVG, the unit meets on Thursdays from 8:00pm–9:30pm.",
           "email": "venturesdonnybrook@gmail.com"
         }
       ],
-      "whatTheyDoTitle": "What Do Ventures Do?",
+      "whatTheyDoTitle": "What Happens in DVG?",
       "whatTheyDoParagraphs": [
-        "Well, it’s up to them. Normally Ventures meet once weekly during school terms but a lot of their time is spent socialising and planning for the next adventures.",
-        "Ventures can get up to anything: mountain hiking, water-based activities, mini-expeditions, camps & expeditions from one night to ten nights in length, community service projects, hostel stays, and sometimes overseas trips. Venture Scouts love the social aspect of Scouting."
+        "Programme choices are driven by the members themselves. They normally meet weekly during school terms, spending much of their time socialising and planning upcoming expeditions.",
+        "Crews take on everything from mountain hiking and water-based sports to mini-expeditions, 1-to-10-night camps, community service projects, hostel stays, and international trips—building strong lifelong friendships along the way."
       ],
       "whatTheyDoImage": "/images/ventures-1.webp",
-      "activitiesTitle": "Venture Activities",
+      "activitiesTitle": "Expeditions & Events",
       "activitiesParagraphs": [
-        "Our Ventures are always up to something depending on their interest. They normally go on camps 5–6 times a year and some day trips besides. Ventures will often take on activities such as national events in smaller groups if they want to. They will also go on a Summer Expedition annually, usually about 14 days in length.",
-        "In between their camps, Ventures will do activities down in the hall, go on hikes, participate in events with the wider Group and much more. You can typically expect a Venture activity of some kind once a month."
+        "DVG typically heads away on camps 5–6 times a year alongside day trips and national challenges in smaller teams. Each summer culminates in a Summer Expedition lasting around 14 days, such as recent trips to Gilwell Park, France, and Austria.",
+        "Between major trips, members run hall nights, hikes, and Group-wide events roughly once a month."
       ],
       "activitiesImage": "/images/ventures-2.webp",
-      "ctaTitle": "Interested in Joining our Ventures?"
+      "ctaTitle": "Interested in Joining DVG?"
     },
     {
       "slug": "rovers",
@@ -223,8 +223,8 @@
       "heroImage": "/images/rovers-hero.webp",
       "shortDescription": "One of the largest Rover Crews in Ireland (ages 18–26), combining ambitious expeditions, social projects, and Group leadership.",
       "introParagraphs": [
-        "Rovers are aged 18–26. They tend to be more ad-hoc than the other sections but will still meet regularly.",
-        "Rovers will often form “crews” for specific projects or initiatives, which is a smaller group of Rovers."
+        "Our young-adult section is open to members aged 18–26. Meetings and events are more flexible and project-driven than the younger age groups while maintaining an active year-round calendar.",
+        "Members frequently form smaller project teams—known as crews—to plan international expeditions, community initiatives, and national Scouting events together."
       ],
       "units": [
         {
@@ -232,21 +232,23 @@
           "name": "Donnybrook Rover Crew (DRC)",
           "day": "Monthly / Ad-hoc",
           "time": "Project & Crew Based",
-          "description": "Donnybrook Rover Crew is one of the largest Groups of Rovers in Ireland and we have a long history of various events and initiatives.",
+          "description": "DRC is one of the largest young-adult crews in Ireland, with a long history of ambitious expeditions, service projects, and leadership across Donnybrook.",
           "email": "apply@donnybrookleaders.com"
         }
       ],
-      "whatTheyDoTitle": "What do Rovers do?",
+      "whatTheyDoTitle": "What Does the Crew Do?",
       "whatTheyDoParagraphs": [
-        "Whatever they want! Hike, social projects, camping, swimming… the adventure is up to you."
+        "Whatever the members choose to tackle—from mountain trekking, wild camping, and sea swimming to major charitable and international projects.",
+        "In recent years, Donnybrook young adults have summitted Mount Kilimanjaro to raise over €2,420 for Their Lives Matter, partnered with scouts in Lesotho through the Lumela–Fáilte programme, volunteered at Aurora campsite in Glencree, Co. Wicklow, and supported River Dodder clean-ups."
       ],
       "whatTheyDoImage": "/images/rovers-1.webp",
-      "activitiesTitle": "Rover Activities",
+      "activitiesTitle": "Crew Activities & Leadership",
       "activitiesParagraphs": [
-        "Many of our Rovers are also Scouters within the Group, so Rovering works around their Section schedules. With Rovers you can expect ad-hoc events about once a month or so."
+        "Many DRC members also volunteer as Scouters across our Beaver Colonies, Cub Packs, Scout Troop, and Venture unit, so outings are scheduled flexibly around weekly section meetings and college or work commitments.",
+        "You can typically expect crew meetups, hikes, social nights, or service projects roughly once a month, alongside national gatherings and summer overseas adventures."
       ],
       "activitiesImage": "/images/rovers-2.webp",
-      "ctaTitle": "Interested in Joining our Rovers?"
+      "ctaTitle": "Interested in Joining DRC?"
     }
   ],
   "news": [

@@ -80,7 +80,7 @@ const allUnits = siteData.sections.flatMap((section) =>
                   <h3>
                     <a href={`/sections/${unit.sectionSlug}/`}>{unit.name}</a>
                   </h3>
-                  <span class="badge">{unit.ages}</span>
+                  <span class="badge">{unit.ages.replace(/^Ages\s+/i, '')}</span>
                 </div>
                 <p class="unit-schedule">
                   <strong>{unit.day}:</strong> {unit.time}

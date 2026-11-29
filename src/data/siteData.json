@@ -33,7 +33,7 @@
       "location": "Donnybrook Fire Station",
       "who": "The Entire Community",
       "ctaLabel": "More Centenary Details",
-      "ctaUrl": "/about",
+      "ctaUrl": "/about/",
       "image": "/images/oiche-na-hoige.webp"
     },
     {
@@ -42,7 +42,7 @@
       "title": "Approaching Our Historic 100th Year",
       "description": "Founded in 1927 as one of the first troops in the Dublin community, Donnybrook Scout Group is preparing an action-packed calendar of activities and events to celebrate a century of All the Red Ties.",
       "ctaLabel": "Read Our History",
-      "ctaUrl": "/about"
+      "ctaUrl": "/about/"
     }
   ],
   "sections": [

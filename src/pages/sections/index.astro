@@ -44,7 +44,7 @@ const allUnits = siteData.sections.flatMap((section) =>
             title={section.name}
             ageRange={section.ageRange}
             description={section.shortDescription}
-            href={`/sections/${section.slug}`}
+            href={`/sections/${section.slug}/`}
             icon={section.icon}
             accentColor={section.accentColor}
           />
@@ -75,7 +75,7 @@ const allUnits = siteData.sections.flatMap((section) =>
               <div class="unit-row-info">
                 <div class="unit-row-top">
                   <h3>
-                    <a href={`/sections/${unit.sectionSlug}`}>{unit.name}</a>
+                    <a href={`/sections/${unit.sectionSlug}/`}>{unit.name}</a>
                   </h3>
                   <span class="badge">{unit.ages}</span>
                 </div>
@@ -101,8 +101,8 @@ const allUnits = siteData.sections.flatMap((section) =>
         <p>Submit a youth or adult volunteer application online or ask about our waiting list.</p>
       </div>
       <div class="cta-actions">
-        <a href="/join-us" class="btn btn-red btn-lg">Apply to Join</a>
-        <a href="/contact" class="btn btn-outline-white btn-lg">Contact Leaders</a>
+        <a href="/join-us/" class="btn btn-red btn-lg">Apply to Join</a>
+        <a href="/contact/" class="btn btn-outline-white btn-lg">Contact Leaders</a>
       </div>
     </div>
   </section>

@@ -18,7 +18,9 @@ const {
   preloadImage,
 } = Astro.props;
 
-const canonicalPath = Astro.url.pathname;
+const canonicalPath = Astro.url.pathname.endsWith('/')
+  ? Astro.url.pathname
+  : `${Astro.url.pathname}/`;
 ---
 
 <!doctype html>

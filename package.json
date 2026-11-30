@@ -7,7 +7,9 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "fetch:instagram": "node --env-file-if-exists=.env scripts/fetch-instagram.mjs",
+    "build": "node --env-file-if-exists=.env scripts/fetch-instagram.mjs && astro build",
+    "build:site": "astro build",
     "preview": "astro preview",
     "astro": "astro"
   },

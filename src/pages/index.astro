@@ -2,9 +2,11 @@
 import Layout from '../layouts/Layout.astro';
 import SectionCard from '../components/SectionCard.astro';
 import siteData from '../data/siteData.json';
+import { getNewsItems } from '../utils/instagram';
 
 const mainAnnouncement = siteData.announcements[0];
 const centenaryAnnouncement = siteData.announcements[0];
+const newsItems = getNewsItems();
 
 const scheduleMap: Record<string, string> = {
   beavers: 'Wednesdays & Thursdays, 6:30pm – 7:30pm',
@@ -155,15 +157,22 @@ const scheduleMap: Record<string, string> = {
       </div>
 
       <div class="grid grid-4">
-        {siteData.news.map((item) => (
+        {newsItems.map((item) => (
           <article class="card news-card">
             <div class="news-img-wrap">
-              <img src={item.image} alt={item.title} width="800" height="600" loading="lazy" decoding="async" />
-              <span class="news-tag">{item.tag}</span>
+              <img
+                src={item.image}
+                alt={item.title}
+                width={item.width ?? 800}
+                height={item.height ?? 600}
+                loading="lazy"
+                decoding="async"
+              />
+              {item.tag && <span class="news-tag">{item.tag}</span>}
             </div>
             <div class="card-body news-body">
               <h3>{item.title}</h3>
-              <p>{item.summary}</p>
+              {item.summary && <p>{item.summary}</p>}
               <a
                 href={item.link}
                 target="_blank"

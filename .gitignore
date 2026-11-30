@@ -25,3 +25,7 @@ pnpm-debug.log*
 
 .vscode/
 .unlighthouse/
+
+# Generated build-time Instagram feed
+src/data/instagram-feed.json
+public/images/instagram/

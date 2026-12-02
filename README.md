@@ -1,6 +1,6 @@
 # 3rd/40th/41st Dublin — Donnybrook Scout Group (`3rdscouts.ie`)
 
-Static website for the **3rd/40th/41st Dublin, Donnybrook Scout Group** (*"All the Red Ties"*), rebuilt with [Astro](https://astro.build) for speed, accessibility, and zero-JS-by-default performance.
+Static website for the **3rd/40th/41st Dublin, Donnybrook Scout Group**, rebuilt with [Astro](https://astro.build) for speed, accessibility, and zero-JS-by-default performance.
 
 ## Project Structure
 
